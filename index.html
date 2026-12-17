@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Mizba Fatima</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="sparkles" id="sparkles"></div>
+
+    <!-- SCENE 1: WELCOME -->
+    <section class="scene active" id="scene1">
+        <div class="welcome-card">
+            <div class="small-heading">A SPECIAL DAY • A SPECIAL PERSON</div>
+
+            <div class="crown">♕</div>
+
+            <h1>Happy Birthday</h1>
+            <h2>Mizba Fatima</h2>
+
+            <div class="gold-line"></div>
+
+            <p>
+                Today, the world celebrates someone
+                truly wonderful.
+            </p>
+
+            <p class="subtext">
+                A little surprise has been prepared just for you.
+            </p>
+
+            <button class="luxury-button" onclick="nextScene(2)">
+                Begin Your Surprise <span>✧</span>
+            </button>
+
+            <div class="bottom-text">MADE WITH LOVE • JUST FOR YOU</div>
+        </div>
+    </section>
+
+
+    <!-- SCENE 2: GIFT -->
+    <section class="scene" id="scene2">
+        <div class="content">
+            <div class="small-heading">SOMETHING SPECIAL FOR YOU</div>
+
+            <h1 class="scene-title">A Little Gift</h1>
+
+            <p class="description">
+                Every beautiful day deserves a beautiful surprise.
+            </p>
+
+            <div class="gift-area" id="gift" onclick="openGift()">
+                <div class="gift-box">
+                    <div class="gift-lid">
+                        <span>✧</span>
+                    </div>
+                    <div class="gift-body">
+                        <div class="ribbon"></div>
+                    </div>
+                    <div class="gift-bow">🎀</div>
+                </div>
+            </div>
+
+            <p class="hint" id="giftHint">Tap the gift to open your surprise ✨</p>
+
+            <button class="luxury-button hidden" id="giftNext"
+                onclick="nextScene(3)">
+                Discover Your Wishes →
+            </button>
+        </div>
+    </section>
+
+
+    <!-- SCENE 3: WISHES -->
+    <section class="scene" id="scene3">
+        <div class="content">
+            <div class="small-heading">A FEW WORDS FOR YOU</div>
+
+            <h1 class="scene-title">Little Wishes</h1>
+
+            <p class="description">
+                May these little wishes brighten your special day.
+            </p>
+
+            <div class="wish-grid">
+                <div class="wish-card">
+                    <span>🌸</span>
+                    <h3>Happiness</h3>
+                    <p>May every day bring you reasons to smile.</p>
+                </div>
+
+                <div class="wish-card">
+                    <span>✨</span>
+                    <h3>Dreams</h3>
+                    <p>May your beautiful dreams find their way to you.</p>
+                </div>
+
+                <div class="wish-card">
+                    <span>💖</span>
+                    <h3>Love</h3>
+                    <p>May your life always be surrounded by kindness.</p>
+                </div>
+
+                <div class="wish-card">
+                    <span>🦋</span>
+                    <h3>Success</h3>
+                    <p>May every new chapter bring wonderful opportunities.</p>
+                </div>
+            </div>
+
+            <button class="luxury-button" onclick="nextScene(4)">
+                Let's Celebrate →
+            </button>
+        </div>
+    </section>
+
+
+    <!-- SCENE 4: CELEBRATION -->
+    <section class="scene" id="scene4">
+        <div class="content">
+            <div class="small-heading">THE MOMENT IS HERE</div>
+
+            <h1 class="scene-title">Make a Wish!</h1>
+
+            <div class="cake">
+                <div class="flame" id="flame">🔥</div>
+                <div class="candle"></div>
+                <div class="cake-top"></div>
+                <div class="cake-middle"></div>
+                <div class="cake-bottom"></div>
+            </div>
+
+            <p class="description" id="cakeMessage">
+                A special birthday wish is waiting for you.
+            </p>
+
+            <button class="luxury-button" id="wishButton"
+                onclick="makeWish()">
+                Make Your Wish ✨
+            </button>
+
+            <button class="luxury-button hidden" id="finalButton"
+                onclick="nextScene(5)">
+                Enter the Grand Finale →
+            </button>
+        </div>
+    </section>
+
+
+    <!-- SCENE 5: CINEMATIC FINALE -->
+    <section class="scene finale" id="scene5">
+        <div class="finale-content">
+            <div class="final-star">✧</div>
+
+            <p class="small-heading">THIS MOMENT IS YOURS</p>
+
+            <h1>Happy Birthday</h1>
+
+            <h2>Mizba Fatima</h2>
+
+            <div class="gold-line"></div>
+
+            <p class="final-message">
+                May your life be as beautiful as the stars,
+                as bright as the sunshine,
+                and as magical as this moment.
+            </p>
+
+            <div class="final-hearts">♡ ✨ ♡</div>
+
+            <h3>Keep Shining, Always!</h3>
+
+            <p class="signature">With warmest wishes 💗</p>
+
+            <button class="luxury-button" onclick="restartWebsite()">
+                Relive the Magic ↻
+            </button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
